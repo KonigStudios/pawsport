@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawSport - Your Pet Passport</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: #fdfaf6;
+            color: #2d2d2d;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #7b5e57;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #444;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #7b5e57;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 8%;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .hero-text h1 {
+            font-size: 3.4rem;
+            line-height: 1.1;
+            color: #2b2b2b;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #7b5e57;
+            color: white;
+            text-decoration: none;
+            border-radius: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #5f463f;
+        }
+
+        .hero img {
+            width: 450px;
+            max-width: 100%;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .section {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 2.3rem;
+            margin-bottom: 20px;
+            color: #2d2d2d;
+        }
+
+        .section p {
+            max-width: 700px;
+            margin: auto;
+            color: #666;
+            margin-bottom: 50px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #7b5e57;
+        }
+
+        .support {
+            background: #fff7f2;
+            border-radius: 30px;
+        }
+
+        .cta {
+            background: #7b5e57;
+            color: white;
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta .btn {
+            background: white;
+            color: #7b5e57;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            color: #777;
+            border-top: 1px solid #eee;
+        }
+
+        footer a {
+            color: #7b5e57;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        @media(max-width: 900px){
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero img {
+                margin-top: 40px;
+            }
+
+            .hero-text h1 {
+                font-size: 2.4rem;
+            }
+
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 PawSport</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#features">Features</a>
+        <a href="#support">Support</a>
+        <a href="#download">Download</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Your Pet Passport, Simplified.</h1>
+        <p>
+            Keep vaccines, travel documents, health records, and pet essentials
+            organized in one beautiful place with PawSport.
+        </p>
+        <a href="#" class="btn">Download App</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=900&q=80" alt="Border Collie">
+</section>
+
+<section class="section" id="features">
+    <h2>Everything Your Pet Needs</h2>
+    <p>
+        PawSport helps pet owners keep track of important health records,
+        travel requirements, reminders, and digital documentation effortlessly.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Digital Passport</h3>
+            <p>Store all pet travel and identification documents securely.</p>
+        </div>
+
+        <div class="card">
+            <h3>Vaccine Reminders</h3>
+            <p>Never miss an important vaccine or health checkup again.</p>
+        </div>
+
+        <div class="card">
+            <h3>Travel Ready</h3>
+            <p>Keep your pet prepared for domestic and international trips.</p>
+        </div>
+
+        <div class="card">
+            <h3>Medical Records</h3>
+            <p>Organize vet visits, treatments, and important history.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section support" id="support">
+    <h2>Support When You Need It</h2>
+    <p>
+        Our team is here to help you with app support, account questions,
+        technical assistance, and general pet passport guidance.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Email Support</h3>
+            <p>Reach our support team anytime for personalized assistance.</p>
+        </div>
+
+        <div class="card">
+            <h3>FAQ Center</h3>
+            <p>Quick answers for common questions and app setup help.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fast Response</h3>
+            <p>We work hard to provide quick and reliable customer support.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta" id="download">
+    <h2>Ready to Simplify Pet Care?</h2>
+    <p>Download PawSport today and keep your pet’s records safe, organized, and always accessible.</p>
+    <a href="#" class="btn">Get PawSport</a>
+</section>
+
+<footer>
+    <p>
+        <a href="#">Privacy Policy</a> |
+        <a href="#">Terms</a>
+    </p>
+    <p>© 2026 PawSport. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
